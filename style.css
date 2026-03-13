@@ -7,8 +7,6 @@ body{
     justify-content:center;
     align-items:center;
 }
-
-/* CARD UTAMA */
 .card{
     background:white;
     padding:50px;
@@ -17,8 +15,6 @@ body{
     box-shadow:0 10px 25px rgba(0,0,0,0.1);
     text-align:center;
 }
-
-/* INDEX PAGE */
 .update{
     color:#6c63ff;
     font-size:12px;
@@ -51,9 +47,6 @@ h1{
 .button:hover{
     background:#374151;
 }
-
-/* LIST MATERI PAGE */
-
 h2{
     text-align:center;
     color:#1f2937;
@@ -85,4 +78,5 @@ ol{
 }
 .materi-list{
     margin:10 px 0;
+
 }
