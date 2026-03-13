@@ -1,0 +1,88 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#eef1f5;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD UTAMA */
+.card{
+    background:white;
+    padding:50px;
+    width:500px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* INDEX PAGE */
+.update{
+    color:#6c63ff;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+h1{
+    margin:10px 0 20px;
+    color:#1f2937;
+}
+
+.text{
+    color:#6b7280;
+    font-size:15px;
+    line-height:1.6;
+}
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#111827;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#374151;
+}
+
+/* LIST MATERI PAGE */
+
+h2{
+    text-align:center;
+    color:#1f2937;
+}
+
+h3{
+    color:#5b6cff;
+    margin-top:20px;
+    text-align:left;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #ddd;
+    margin:10px 0 15px;
+    width: 100%;
+}
+
+ul{
+    text-align:left;
+    color:#4b5563;
+    list-style-type: square;
+}
+
+ol{
+    text-align:left;
+    color:#4b5563;
+    margin-top: 8px;
+}
+.materi-list{
+    margin:10 px 0;
+}
